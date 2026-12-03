@@ -20,6 +20,9 @@ The Menu Highlight block allows you to visually distinguish specific navigation 
 * **Menu items to highlight:** Enter the names of the menu items you want to highlight, separated by commas (e.g., Sale, New Arrivals). The names must match exactly the link names used in your navigation menu.
 * **Highlight color:** Set the color used to highlight the specified menu items.
 * **Custom icon:** Upload an optional icon displayed next to the highlighted menu items. The recommended size is 24x24px.
+* **Icon size:** Set the icon size relative to the menu text size, from 50% to 300%. 100% (default) keeps the icon as tall as the text. *(v2.6.0)*
+* **Show mobile icon size:** Enable this toggle to set a separate icon size for screens below 1200px. *(v2.6.0)*
+* **Mobile icon size:** Set the icon size on screens below 1200px, from 50% to 300%. Available only when **Show mobile icon size** is enabled. *(v2.6.0)*
 
 ## How to Add a Menu Highlight Block
 

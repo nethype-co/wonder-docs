@@ -57,7 +57,7 @@ The selection is saved in the customer's browser. It stays when they move betwee
 
 * **Clear button style:** Choose the style of the **Clear all** button in the compare bar (primary, secondary or underline link).
 * **Compare button style:** Choose the style of the **Compare** button in the compare bar (primary, secondary or underline link).
-* **Icon position on product cards:** Choose where the compare checkbox sits on product cards (top left or top right). If the wishlist heart is in the same corner, the checkbox sits next to it.
+* **Icon position on product cards:** Choose where the compare checkbox sits on product cards (top left or top right).
 
 **Colors**
 

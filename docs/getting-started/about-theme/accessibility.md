@@ -18,7 +18,8 @@ The Wonder Theme includes numerous accessibility features out of the box:
 - **Keyboard Navigation**  -  all interactive elements (links, buttons, forms, menus) are fully navigable via keyboard
 - **ARIA Labels**  -  descriptive labels on interactive elements to provide context for assistive technologies
 - **Focus Management**  -  visible focus indicators on all interactive elements, with proper focus trapping in modals and drawers
-- **Skip Navigation**  -  a "Skip to content" link for keyboard users to bypass repetitive navigation
+- **Skip Navigation**  -  "Skip to content" and "Skip to footer" links for keyboard users to bypass repetitive navigation
+- **Escape Key**  -  pressing Esc closes desktop menu dropdowns
 - **Color Contrast**  -  default color schemes designed to meet WCAG AA contrast requirements
 - **Responsive Text**  -  scalable typography that respects browser zoom and text size preferences
 - **Alt Text Support**  -  all image fields support alternative text for screen readers

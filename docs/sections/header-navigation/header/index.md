@@ -81,6 +81,8 @@ To add a language, go to your language settings.
 
 * **Show language selector** – Enable this toggle to display the language selector in the header.
 
+To show the language code (EN) or the full name (English) in the selector, go to **Theme settings > Localization drawer > Language label**. See [General Settings](/theme-settings/general-settings#localization).
+
 ![Header country](/img/docs/header-country.png)
 
 ### Drawer
@@ -89,6 +91,12 @@ To add a language, go to your language settings.
 * **Enable submenu link in drawer** – Enable this toggle to allow clicking a submenu title to navigate to its category page. When enabled, the submenu will open only when clicking the + icon or the blank space next to it.
 
 ![Header drawer](/img/docs/header-drawer.png)
+
+### Header Icons
+
+Choose where each header icon is shown. Desktop starts at 900px.
+
+* **Account icon** – Choose **Desktop and mobile** (default), **Desktop only**, **Mobile only**, or **Hidden**. The icon is shown only when customer accounts are enabled in your store. *(v2.6.0)*
 
 ### Search
 

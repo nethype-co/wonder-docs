@@ -27,6 +27,8 @@ The **Background Video** section adds a dynamic and visually engaging element to
 * **Enable autoplay** : Automatically play the video when the page loads.
 * **Show video controls** : Enable this option to allow users to play, pause, or navigate through the video.
 
+From v2.6.0, the video loads and plays only when the section is in view. If the device blocks autoplay, for example an iPhone in Low Power Mode, a play button is shown so visitors can start the video.
+
 ##### Embedded Video from URL
 
 * **Link for YouTube/Vimeo** : Add a YouTube or Vimeo link if no Shopify-hosted video is selected. Ensure the link complies with Shopify's documentation.
@@ -86,6 +88,8 @@ Click one of the preloaded **button** block to customize it.
 ## Customize Countdown timer block
 
 The **Countdown Timer** block is a dynamic feature designed to create urgency and encourage customer action by displaying a countdown to a specific date and time. This block is perfect for highlighting limited-time offers, upcoming events, or product launches. It helps drive engagement and motivates customers to act before the timer expires.
+
+From v2.6.0, the end date is read in your store's time zone, so the countdown ends at the same moment for every visitor.
 
 ![](/img/docs/4d51de8be3d3.jpeg)
 

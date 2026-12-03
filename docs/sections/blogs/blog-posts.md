@@ -20,6 +20,20 @@ The Blog Posts section displays a grid of blog articles with filtering by tags, 
 
 - **Show blog title** — Enable this toggle to display the blog name as a heading above the posts grid.
 
+### Articles
+
+<SectionMeta version="v2.6.0" />
+
+- **Article source** — Choose where the posts come from:
+  - **Automatic** (default): Shows the latest posts from the selected **Blog**.
+  - **Manual**: Shows the articles you pick in **Articles**, in the order you set.
+- **Blog** — Select the blog to show posts from. Used when **Article source** is set to Automatic. It also sets where the "View all" button links.
+- **Articles** — Pick up to 12 articles to show. Used when **Article source** is set to Manual.
+- **Maximum posts to show** — Set how many posts are shown, from 1 to 12 (default: 3).
+- **Number of columns on desktop** — Choose 2, 3 (default), or 4 columns.
+- **Number of columns on mobile** — Choose 1 (default) or 2 columns.
+- **Enable "View all posts" button** — Show a button to the blog when it has more posts than shown. Available only when **Article source** is set to Automatic.
+
 ### Tags Navigation
 
 - **Show tags filter** — Enable this toggle to display a row of tag buttons above the posts, allowing visitors to filter articles by category.
@@ -39,7 +53,6 @@ The Blog Posts section displays a grid of blog articles with filtering by tags, 
 - **Tag text style** — Choose between Body and Button text styling for tags displayed on the cards.
 - **Image ratio** — Choose how the featured image is cropped — Adapt to image preserves the original proportions.
 - **Column alignment** — Set the horizontal alignment of content within each card — Left or Center.
-- **Number of columns on desktop** — Choose between 2 or 3 columns for the posts grid on desktop.
 - **Button Style** — Choose the visual style of the read more button on each card.
 
 ### Large Screen Version

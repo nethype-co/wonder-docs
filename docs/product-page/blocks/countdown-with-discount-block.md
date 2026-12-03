@@ -27,7 +27,7 @@ The Countdown with Discount Code block displays a promotional banner on the prod
 
 ### Countdown
 
-- **End date and time** — Set the date and time at which the countdown ends. Enter the value in the format `YYYY-MM-DD HH:MM`.
+- **End date and time** — Set the date and time at which the countdown ends. Enter the value in the format `YYYY-MM-DD HH:MM`. The time is read in your store's time zone, so the countdown ends at the same moment for every visitor. *(v2.6.0)*
 - **Expired message** — Enter the message displayed once the countdown has reached zero.
 - **Show labels below the timer** — Enable this toggle to display labels such as Days, Hours, Min, and Sec beneath the timer digits.
 - **Style** — Set the text style of the timer digits — Headline or Body.

@@ -18,6 +18,7 @@ This page covers layout, animations, icons, search, social media, and other glob
 - **Enable animations** — Turn on scroll-triggered animations throughout the theme.
 - **Enable picture animations** — Turn on reveal animations for images.
 - **Disable animations on mobile** — Turn off all animations on mobile devices for improved performance.
+- **Animate menu items** — Menu links fade in one after another when a menu or dropdown opens. Works in the desktop menu and in the menu drawer. Off by default. *(v2.6.0)*
 
 ## Icon Set
 
@@ -87,6 +88,14 @@ Add your social media profile URLs. These are displayed in the footer and other 
 ## Localization
 
 - **Show flag in localization drawer** — Display country flags next to language/country options in the localization selector.
+- **Language label** — Choose what the language selector in the header shows: **Code** (for example EN, default) or **Name** (for example English). *(v2.6.0)*
+- **Language name case** — Show the language name in **Title case** (English, default) or **Uppercase** (ENGLISH). Available only when **Language label** is set to Name. *(v2.6.0)*
+
+## Performance
+
+- **Enable link preloading on hover** — Preloads internal links the visitor is about to click, for near-instant navigation. On by default. Turn it off only if a third-party app or analytics tool conflicts with link prefetching.
+- **Preload main product image** — Loads the main product gallery image early to improve Largest Contentful Paint. On by default. Turn it off if your gallery layout has a different main image.
+- **Load product gallery images on demand** — Loads only the visible gallery photos first and fetches the rest in the background after the page loads. On by default. Turn it off to load every gallery photo upfront, as in earlier versions. *(v2.6.0)*
 
 ## Currency Format
 
