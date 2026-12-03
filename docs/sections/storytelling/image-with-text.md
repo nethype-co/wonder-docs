@@ -113,6 +113,8 @@ Click on the **table** block to customize it.
 
 The **Countdown Timer** block is a dynamic feature designed to create urgency and encourage customer action by displaying a countdown to a specific date and time. This block is perfect for highlighting limited-time offers, upcoming events, or product launches. It helps drive engagement and motivates customers to act before the timer expires.
 
+From v2.6.0, the end date is read in your store's time zone, so the countdown ends at the same moment for every visitor.
+
 ![](/img/docs/4d51de8be3d3.jpeg)
 
 ## Customize Spacer block

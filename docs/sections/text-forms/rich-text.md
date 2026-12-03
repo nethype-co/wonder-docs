@@ -80,7 +80,7 @@ The **Icon with text** block displays a small icon alongside a short line of tex
 
 The **Countdown timer** block displays a live countdown to a specific date and time, ideal for promoting limited-time offers or upcoming launches.
 
-- **End date and time:** Set the date and time the countdown will count down to. Enter the date and time in the format YYYY-MM-DD HH:MM.
+- **End date and time:** Set the date and time the countdown will count down to. Enter the date and time in the format YYYY-MM-DD HH:MM. The time is read in your store's time zone, so the countdown ends at the same moment for every visitor. *(v2.6.0)*
 - **Expired message:** Enter the message displayed once the countdown has ended.
 - **Show labels below the timer:** Enable this toggle to display labels (such as Days, Hours, Min, Sec) below the timer numbers.
 - **Style:** Choose the visual style of the timer — **headline** or **text**.
