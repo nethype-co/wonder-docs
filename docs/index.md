@@ -39,6 +39,29 @@ Complete documentation for the Wonder Shopify theme  -  sections, blocks, guides
   </a>
 </div>
 
+<div className="ai-tools-callout">
+
+<span className="ai-badge">✦ New · AI Tools</span>
+
+## Ask your AI assistant about Wonder
+
+Connect **Claude, ChatGPT, Cursor or Codex** to Wonder's own knowledge with the <span className="ai-kw">Wonder MCP server</span>, or install the <span className="ai-kw">Wonder AI Toolkit</span> plugin in your coding agent. Your assistant then answers from this documentation, knows the known issues of your Wonder version, and builds custom sections that fit the theme, survive updates and can be previewed on your own store first.
+
+- **"Add a team section to my home page and show me a preview"** Builds a section that fits Wonder, puts it on a private copy of your theme and sends you a preview link. Your live store stays untouched.
+- **"Is there a setting to hide the sticky add-to-cart bar?"** Finds the exact setting in the theme editor.
+- **"The theme editor freezes on 2.5.1. Bug?"** Checks known issues and tells you which update fixes it.
+- **"Update my customised theme to the latest Wonder"** Finds your code changes and moves them to the new version.
+
+Free, and no account needed. The Wonder server never accesses your store: previews run on your computer, and you log in to Shopify yourself.
+
+<div className="ai-actions">
+  <a className="ai-btn" href="/ai-agents/setup">Set it up in 2 minutes →</a>
+  <a className="ai-link" href="/ai-agents/tutorial-custom-section">Tutorial: build a section and preview it</a>
+  <a className="ai-link" href="/ai-agents/using-wonder-mcp">What it can do</a>
+</div>
+
+</div>
+
 ---
 
 ## Getting Started
@@ -54,6 +77,7 @@ Install, configure, and customize the Wonder theme.
 - [Setting Up Navigation](getting-started/basics/setting-up-navigation)
 - [Sharing a Theme Preview](getting-started/basics/sharing-a-preview-of-your-shopify-theme)
 - [Editing Theme Files](getting-started/basics/customizing-your-theme-by-editing-theme-files)
+- [Updating Wonder](getting-started/basics/updating-wonder)
 
 </div>
 <div className="col col--6">
@@ -81,10 +105,15 @@ General settings that apply across your entire Wonder theme.
 - [Product Badges](theme-settings/product-badges)  -  Set up Sale, New, and custom badges on product cards
 - [Cross Sell](theme-settings/cross-sell)  -  Configure cross-selling to boost average order value
 - [Custom Fonts](theme-settings/custom-fonts)  -  Step-by-step guide to adding custom fonts
+- [Custom CSS](theme-settings/custom-css)  -  Change the look safely, in a way that survives theme updates
+- [Customer Accounts](theme-settings/customer-accounts)  -  Login, registration and account pages, extra sign-up fields
+- [Quick Buy Drawer Gallery](theme-settings/quick-buy-drawer-gallery)  -  Show all product images and videos in the quick buy drawer
 
 ---
 
 ## Sections
+
+See [all sections at a glance](sections/all-sections), grouped as in **Add section**.
 
 <div className="row margin-bottom--lg">
 <div className="col col--6">
@@ -97,6 +126,7 @@ General settings that apply across your entire Wonder theme.
 - [Logo Banner](sections/header-navigation/logo-banner)
 - [Logo Banner with Text](sections/header-navigation/logo-banner-with-text)
 - [Menu Highlight](sections/header-navigation/header/block-menu-highlight)
+- [Menu Image](sections/header-navigation/header/block-menu-image)
 
 ### [Banners](sections/banners)
 - [Banner Card](sections/banners/banner-card)
@@ -234,5 +264,9 @@ General settings that apply across your entire Wonder theme.
 ## FAQ & Troubleshooting
 
 Common issues and frequently asked questions.
+
+- [Updating Wonder: what's kept and what isn't](getting-started/basics/updating-wonder)
+- [Does Wonder have…?](faq-troubleshooting/does-wonder-have)
+- [Ask your AI assistant](/ai-agents/setup): it checks the known issues of your Wonder version
 
 </div>

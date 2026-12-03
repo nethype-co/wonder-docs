@@ -101,6 +101,7 @@ const config: Config = {
       '@docusaurus/plugin-client-redirects',
       {
         redirects: [
+          { from: ['/ai-agents/tutorial-test-theme', '/ai-agents/tutorial-preview-custom-section'], to: '/ai-agents/tutorial-custom-section' },
           // Old /question/ article URLs → new docs paths
           { from: '/question/a-complete-guide-to-customizing-the-variant-picker', to: '/guides/how-to-articles/a-complete-guide-to-customizing-the-variant-picker' },
           { from: '/question/a-step-by-step-guide-to-personalizing-your-product-pages-with-custom-options', to: '/guides/how-to-articles/a-step-by-step-guide-to-personalizing-your-product-pages-with-custom-options' },
@@ -222,6 +223,9 @@ const config: Config = {
           { from: '/home-v2', to: '/' },
           // Changelog
           { from: '/changelog-category/release-notes', to: '/changelog' },
+          // Short links for the Wonder AI tools (mcp.wonder-theme.com points here)
+          { from: '/mcp', to: '/ai-agents/setup' },
+          { from: '/ai', to: '/ai-agents' },
         ],
       },
     ],
@@ -244,6 +248,12 @@ const config: Config = {
   ],
 
   themeConfig: {
+    announcementBar: {
+      id: 'ai-tools-2026-11',
+      content:
+        '<span class="ai-bar-badge">New</span> Ask Claude, ChatGPT or Cursor about Wonder with the Wonder MCP server &amp; AI Toolkit. <a href="/ai-agents/setup">Set it up →</a>',
+      isCloseable: true,
+    },
     colorMode: {
       defaultMode: 'light',
       respectPrefersColorScheme: true,
@@ -275,6 +285,12 @@ const config: Config = {
           to: '/video-tutorials',
           label: 'Video Tutorials',
           position: 'left',
+        },
+        {
+          to: '/ai-agents',
+          label: 'AI Tools',
+          position: 'left',
+          className: 'navbar-ai-link',
         },
         {
           to: '/changelog',
@@ -309,6 +325,10 @@ const config: Config = {
             {
               label: 'Product Page',
               to: '/product-page/blocks',
+            },
+            {
+              label: 'AI Tools',
+              to: '/ai-agents',
             },
           ],
         },
@@ -356,6 +376,7 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
+      additionalLanguages: ['bash', 'diff', 'toml', 'markup-templating', 'liquid'],
     },
   } satisfies Preset.ThemeConfig,
 };
