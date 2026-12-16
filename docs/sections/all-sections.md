@@ -6,7 +6,7 @@ sidebar_position: 0
 
 # All Wonder sections
 
-Every section you can add in the theme editor (**Add section**), grouped by the category shown there. Wonder 2.5.2. Click a name to open its article.
+Every section you can add in the theme editor (**Add section**), grouped by the category shown there. Wonder 2.6.0. Click a name to open its article.
 
 ## Banners (5)
 
@@ -36,13 +36,14 @@ Every section you can add in the theme editor (**Add section**), grouped by the 
 - [Email signup](/sections/forms/email-signup)
 - [Newsletter with image](/sections/forms/newsletter-with-image)
 
-## Other (7)
+## Other (8)
 
 - [AI section](/sections/text-forms/ai-section)
 - Button
 - Custom Liquid
 - [Featured navigation](/sections/text-forms/featured-navigation)
 - [Map with Address](/sections/text-forms/map-section)
+- [Navigation with images](/sections/other/navigation-with-images)
 - Page content
 - [Pills navigation](/sections/other/pills-navigation)
 
@@ -105,7 +106,7 @@ Every section you can add in the theme editor (**Add section**), grouped by the 
 
 ## Not in Add section
 
-These are part of page templates or of the header and footer, so you'll find them on their template rather than in **Add section**: [Announcement bar](/sections/header-navigation/announcement-bar), [Header](/sections/header-navigation/header), Footer, [Product information](/product-page/product-information), Collection banner, Search results, Blog post, [Notification pop-up](/sections/header-navigation/notification-pop-up) and others.
+These are part of page templates or of the header and footer, so you'll find them on their template rather than in **Add section**: [Announcement bar](/sections/header-navigation/announcement-bar), [Header](/sections/header-navigation/header), Footer, [Product information](/product-page/product-information), Collection banner, Search results, Blog post, [Notification pop-up](/sections/header-navigation/notification-pop-up), the Compare products and Wishlist pages, and others.
 
 :::tip Ask your AI assistant
 An [AI assistant connected to Wonder](/ai-agents/setup) gets this list for your exact Wonder version, and can tell you which section fits what you want to build. Try *"Which Wonder sections can show testimonials?"*

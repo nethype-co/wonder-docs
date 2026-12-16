@@ -27,7 +27,7 @@ What can I change in Wonder's Image with text section?
 ```
 
 ```text title="Custom CSS"
-My store runs Wonder 2.5.2. Make the add to cart button text uppercase, using Theme settings → Custom CSS. Check the CSS before you give it to me.
+My store runs Wonder 2.6.0. Make the add to cart button text uppercase, using Theme settings → Custom CSS. Check the CSS before you give it to me.
 ```
 
 An answer that points you to an **existing setting** is the best outcome: settings survive theme updates, code changes don't.
@@ -37,7 +37,7 @@ My store runs Wonder 2.5.1. The theme editor freezes after I move the Scrolling 
 ```
 
 ```text title="Build a section"
-My store runs Wonder 2.5.2. Create a custom Wonder section "Team": a photo, name, role and short bio for each person, three per row. Validate it before you give it to me.
+My store runs Wonder 2.6.0. Create a custom Wonder section "Team": a photo, name, role and short bio for each person, three per row. Validate it before you give it to me.
 ```
 
 ```text title="Build it and show me on my store (coding agent with the Wonder AI Toolkit)"
@@ -86,7 +86,7 @@ Answers how-to questions from [support.wonder-theme.com](https://support.wonder-
 The assistant should call this first when you report a problem. Here is a real response for a store on an older version:
 
 ```text title="get_known_issues → response (excerpt)"
-Latest Wonder release: 2.5.2.
+Wonder 2.5.1 (latest release: 2.6.0, an update is available).
 
 ## Theme editor freezes after moving Scrolling text banner / Scrolling icon with text [FIXED in 2.5.2]
 Affects: earlier – 2.5.1
@@ -105,7 +105,7 @@ Answers *"what's new"*, *"what do I get by updating from 2.4.0"* and *"since whi
 Answers *"which Wonder sections can show testimonials?"* or *"does Wonder have a section to compare products?"*, so the assistant suggests an existing section before building a new one. Real response:
 
 ```text title="list_sections → response for testimonial"
-Wonder 2.5.2: 4 sections, 0 theme blocks (filtered from 117).
+Wonder 2.6.0: 4 sections, 0 theme blocks (filtered from 127).
 
 ## Sections
 - Testimonial images — sections/testimonial-images.liquid · category: Testimonials · 30 settings · blocks: testimonial
@@ -121,7 +121,7 @@ See also [All sections](/sections/all-sections).
 Answers *"is there a setting to hide the sticky add-to-cart bar on mobile?"* or *"what can I change in the Image with text section?"*. It returns every setting with the label you see in the theme editor, so the assistant can tell you exactly where to click. Large sections (like **Product information**) return the section settings plus a summary of the blocks; the assistant then asks for one block at a time.
 
 ```text title="get_section_schema → response for main-product (excerpt)"
-Section "Product information" (sections/main-product.liquid), Wonder 2.5.2.
+Section "Product information" (sections/main-product.liquid), Wonder 2.6.0.
 Labels are the English theme-editor labels.
 
 { "type": "header", "content": "Sticky buy button" },
@@ -140,7 +140,7 @@ Used when you ask for custom JavaScript, for example *"when a customer picks ano
 ```text title="get_component_api → response for variantChangeEnd"
 variantChangeEnd (event), from "JavaScript Events Reference":
 https://support.wonder-theme.com/developer/javascript-events#variantchangeend
-Present in Wonder 2.5.2.
+Present in Wonder 2.6.0.
 
 Dispatched on the `variant-options` element after the variant UI has fully updated.
 ```
@@ -154,7 +154,7 @@ Used together whenever you ask for a new section. The assistant starts from the 
 The validator then checks the finished file against **your store's Wonder version**: Shopify Theme Check plus Wonder consistency checks (`wonder-*`), such as hard-coded colours or fonts, settings that do nothing, or CSS variables and classes that don't exist in that version. Conventions differ between releases, so tell the assistant your Wonder version. A first draft often fails, which is exactly why the check exists:
 
 ```text title="validate_section → response for a first draft"
-INVALID (Wonder 2.5.2, with Shopify Theme Check + Wonder conventions): 1 error(s), 3 warning(s).
+INVALID (Wonder 2.6.0, with Shopify Theme Check + Wonder conventions): 1 error(s), 3 warning(s).
 - [ERROR] no-scss (line 54): SCSS syntax found ($variables, @mixin/@include or & nesting).
   Wonder sections use plain CSS.
 - [WARNING] translation-key-label: 1 setting label(s) use t: translation keys (image). ...in a NEW
@@ -172,7 +172,7 @@ The assistant fixes the problems and validates again until it gets `VALID`. A co
 Used when you ask for Custom CSS. `find_selector` looks up the real classes for an element in your Wonder version, so the assistant doesn't guess class names. Real response (excerpt):
 
 ```text title="find_selector → response for add to cart button (excerpt)"
-Wonder 2.5.2: classes and CSS variables matching "add to cart button".
+Wonder 2.6.0: classes and CSS variables matching "add to cart button".
 
 ## Classes
 - .js-add-to-cart on <button> — sections/main-product.liquid, snippets/pdp-block-buy-buttons.liquid, ...
@@ -182,8 +182,8 @@ Wonder 2.5.2: classes and CSS variables matching "add to cart button".
 `validate_css` checks the CSS against Shopify's rules for the Custom CSS fields (character limits, allowed at-rules) and against your Wonder version. Here it catches a typo that would make a rule silently do nothing:
 
 ```text title="validate_css → response"
-VALID for Theme settings → Custom CSS (Wonder 2.5.2): 0 errors, 1 warnings, 113/1500 characters.
-- [WARNING] unknown-class: Not used anywhere in Wonder 2.5.2: .wt-annoucement__close.
+VALID for Theme settings → Custom CSS (Wonder 2.6.0): 0 errors, 1 warnings, 113/1500 characters.
+- [WARNING] unknown-class: Not used anywhere in Wonder 2.6.0: .wt-annoucement__close.
   These rules won't match unless you added those classes yourself. Check spelling and the
   store's Wonder version; find_selector lists real classes.
 - [INFO] wt-global: Theme-wide rules on Wonder core classes change every instance in the store.
