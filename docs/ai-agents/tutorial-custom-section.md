@@ -36,7 +36,7 @@ Sections written from scratch usually break Wonder's section spacing, ignore you
 Paste this into your assistant. Your Wonder version is shown in Shopify admin under **Online Store → Themes**, below the theme name:
 
 ```text title="Prompt"
-My store runs Wonder 2.5.2. Create a custom Wonder section "Team" with the heading "Meet our experts":
+My store runs Wonder 2.6.0. Create a custom Wonder section "Team" with the heading "Meet our experts":
 a photo, name, role and a short bio for each person, three per row. Validate it before you give it to me.
 ```
 
@@ -66,7 +66,7 @@ A well-behaved assistant goes through a few Wonder tool calls. You'll see them i
 **3. Validate the first draft.** Assistants often slip in SCSS, a global selector or a hard-coded colour. This is the real result for a first draft:
 
 ```text title="validate_section → first draft"
-INVALID (Wonder 2.5.2, with Shopify Theme Check + Wonder conventions): 1 error(s), 3 warning(s).
+INVALID (Wonder 2.6.0, with Shopify Theme Check + Wonder conventions): 1 error(s), 3 warning(s).
 - [ERROR] no-scss (line 54): SCSS syntax found ($variables, @mixin/@include or & nesting).
   Wonder sections use plain CSS.
 - [WARNING] translation-key-label: 1 setting label(s) use t: translation keys (image). ...in a NEW
@@ -84,7 +84,7 @@ Besides Shopify's own Theme Check rules, the validator runs Wonder consistency c
 **4. Validate again** after the fixes:
 
 ```text title="validate_section → final version"
-VALID (Wonder 2.5.2, with Shopify Theme Check + Wonder conventions): no errors, 0 warning(s).
+VALID (Wonder 2.6.0, with Shopify Theme Check + Wonder conventions): no errors, 0 warning(s).
 ```
 
 :::warning If your assistant skips validation
